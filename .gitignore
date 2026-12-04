@@ -3,3 +3,4 @@
 /agent.exe
 /dist/
 /cmd/installer/payload/
+.env
